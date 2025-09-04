@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #ffecb3, #ffe082);
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px 30px;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      color: #ff9800;
+    }
+
+    header p {
+      font-size: 1.2em;
+      color: #666;
+      margin-top: 10px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 30px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .project-card {
+      background: #fffde7;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      transition: transform 0.2s, box-shadow 0.3s;
+      text-align: center;
+      border-left: 8px solid #ff9800;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+    }
+
+    .project-card h3 {
+      margin: 10px 0;
+      color: #e65100;
+    }
+
+    .project-card a {
+      display: inline-block;
+      margin-top: 10px;
+      color: #ff9800;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .project-card i {
+      font-size: 2em;
+      margin-bottom: 10px;
+      color: #ff9800;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 10px;
+      font-size: 0.9em;
+      color: #777;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>👋 Hi, I'm Maedot Samson</h1>
+    <p>Welcome to my portfolio. Here are some of my simple web projects built with HTML, CSS & JS.</p>
+  </header>
+
+  <section class="projects">
+
+    <div class="project-card">
+      <i class="fas fa-heart"></i>
+      <h3>Gratitude Jar</h3>
+      <p>A private gratitude note app with a bright design and local storage.</p>
+      <a href="https://12ma345.github.io/gratitude/" target="_blank">View Project →</a>
+    </div>
+
+    <div class="project-card">
+      <i class="fas fa-sun"></i>
+      <h3>Daily Motivation</h3>
+      <p>Get 200+ random motivational quotes with vibrant design and icons.</p>
+      <a href="https://12ma345.github.io/dailymotivation/" target="_blank">View Project →</a>
+    </div>
+
+    <div class="project-card">
+      <i class="fas fa-calculator"></i>
+      <h3>My Calculator</h3>
+      <p>A simple calculator web app built with HTML, CSS, and JavaScript.</p>
+      <a href="https://12ma345.github.io/mycalculator/" target="_blank">View Project →</a>
+    </div>
+
+    <div class="project-card">
+      <i class="fas fa-lock"></i>
+      <h3>My Private Planner</h3>
+      <p>A private daily planner app stored locally with a clean, bright layout.</p>
+      <a href="https://12ma345.github.io/myprivateplanner/" target="_blank">View Project →</a>
+    </div>
+
+  </section>
+
+  <footer>
+    &copy; 2025 12ma345 | Built with ❤️ using HTML, CSS & JavaScript
+  </footer>
+
+</body>
+</html>
